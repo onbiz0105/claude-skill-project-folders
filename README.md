@@ -30,3 +30,7 @@ PF_ROOT=/path/to/root ~/.claude/skills/project-folders/scripts/pf.sh check
 ```bash
 bash ~/.claude/skills/project-folders/scripts/selftest.sh
 ```
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
